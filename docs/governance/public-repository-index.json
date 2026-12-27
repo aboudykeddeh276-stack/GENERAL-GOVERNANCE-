@@ -1,0 +1,193 @@
+{
+  "schema": "keddeh.public-repository-identity.v1",
+  "governance_root": "aboudykeddeh276-stack/GENERAL-GOVERNANCE-",
+  "owner_lineage": "a.keddeh",
+  "observed_at_utc": "2026-12-27T23:29:00Z",
+  "state": "STATE_MODEL_LOCAL",
+  "proof_gate": "PROOF_GATE_PUBLIC_REPOSITORY_IDENTITY_READBACK",
+  "scope": "Public metadata and public README first line only. No private repo, configuration, secrets or proof of runtime/deployment or downstream adoption.",
+  "repositories": [
+    {
+      "repository_id": "1234986365",
+      "identity": "aboudykeddeh276-stack/BRAINK",
+      "visibility": "public",
+      "default_branch": "main",
+      "url": "https://github.com/aboudykeddeh276-stack/BRAINK",
+      "readme": {
+        "observed_blob": "5d82576b7da63495215b232170919d2d66637dee",
+        "observed_heading": "# GENERAL-GOVERNANCE-",
+        "status": "OBSERVED"
+      },
+      "governance_state": "STATE_EXTERNALLY_UNVALIDATED"
+    },
+    {
+      "repository_id": "1282006916",
+      "identity": "aboudykeddeh276-stack/GENERAL-GOVERNANCE-",
+      "visibility": "public",
+      "default_branch": "main",
+      "url": "https://github.com/aboudykeddeh276-stack/GENERAL-GOVERNANCE-",
+      "readme": {
+        "observed_blob": "bd98b93c49c52f93e488dcecddea42c2e2308866",
+        "observed_heading": "# GENERAL-GOVERNANCE-",
+        "status": "OBSERVED"
+      },
+      "governance_state": "STATE_EXTERNALLY_UNVALIDATED"
+    },
+    {
+      "repository_id": "1283385706",
+      "identity": "aboudykeddeh276-stack/KEDDEH_SOFTWARE_NODES",
+      "visibility": "public",
+      "default_branch": "main",
+      "url": "https://github.com/aboudykeddeh276-stack/KEDDEH_SOFTWARE_NODES",
+      "readme": {
+        "observed_blob": "07b7f2dc508f45afe892947882f563bc493d9e4e",
+        "observed_heading": "# KEX HyperDrive Dashboard UI",
+        "status": "OBSERVED"
+      },
+      "governance_state": "STATE_EXTERNALLY_UNVALIDATED"
+    },
+    {
+      "repository_id": "1284830423",
+      "identity": "aboudykeddeh276-stack/KEDDEH-CLOUD-SERVERS-ID-1",
+      "visibility": "public",
+      "default_branch": "main",
+      "url": "https://github.com/aboudykeddeh276-stack/KEDDEH-CLOUD-SERVERS-ID-1",
+      "readme": {
+        "observed_blob": "b93f70456a27b46880d3689672098651fc245704",
+        "observed_heading": "# KEDDEH CLOUD SERVERS — KEX HyperDrive Control Plane",
+        "status": "OBSERVED"
+      },
+      "governance_state": "STATE_EXTERNALLY_UNVALIDATED"
+    },
+    {
+      "repository_id": "1285963247",
+      "identity": "aboudykeddeh276-stack/SERVERS-KEDDEHSYSTEMS",
+      "visibility": "public",
+      "default_branch": "main",
+      "url": "https://github.com/aboudykeddeh276-stack/SERVERS-KEDDEHSYSTEMS",
+      "readme": {
+        "observed_blob": "e66666474a9a86fb68d3e33ba317e8efc72f105c",
+        "observed_heading": "# SERVERS-KEDDEHSYSTEMS",
+        "status": "OBSERVED"
+      },
+      "governance_state": "STATE_EXTERNALLY_UNVALIDATED"
+    },
+    {
+      "repository_id": "1286125593",
+      "identity": "aboudykeddeh276-stack/KEDDEH-ALGEBRA-CORES",
+      "visibility": "public",
+      "default_branch": "main",
+      "url": "https://github.com/aboudykeddeh276-stack/KEDDEH-ALGEBRA-CORES",
+      "readme": {
+        "observed_blob": "44699032ab298e09dea2c30e3540bdc4744262e1",
+        "observed_heading": "# KEDDEH-ALGEBRA-CORES",
+        "status": "OBSERVED"
+      },
+      "governance_state": "STATE_EXTERNALLY_UNVALIDATED"
+    },
+    {
+      "repository_id": "1326626989",
+      "identity": "aboudykeddeh276-stack/gogo",
+      "visibility": "public",
+      "default_branch": "main",
+      "url": "https://github.com/aboudykeddeh276-stack/gogo",
+      "readme": {
+        "observed_blob": null,
+        "observed_heading": null,
+        "status": "NOT_READ_BACK"
+      },
+      "governance_state": "STATE_EXTERNALLY_UNVALIDATED"
+    },
+    {
+      "repository_id": "1351775596",
+      "identity": "aboudykeddeh276-stack/kcloud-substrate",
+      "visibility": "public",
+      "default_branch": "main",
+      "url": "https://github.com/aboudykeddeh276-stack/kcloud-substrate",
+      "readme": {
+        "observed_blob": "eaef6e1c6d588a7990caf50dd6e909ff7d1d7d43",
+        "observed_heading": "# kcloud-substrate",
+        "status": "OBSERVED"
+      },
+      "governance_state": "STATE_EXTERNALLY_UNVALIDATED"
+    },
+    {
+      "repository_id": "1352691078",
+      "identity": "aboudykeddeh276-stack/Braink-Beta",
+      "visibility": "public",
+      "default_branch": "main",
+      "url": "https://github.com/aboudykeddeh276-stack/Braink-Beta",
+      "readme": {
+        "observed_blob": null,
+        "observed_heading": null,
+        "status": "NOT_READ_BACK"
+      },
+      "governance_state": "STATE_EXTERNALLY_UNVALIDATED"
+    },
+    {
+      "repository_id": "1367248647",
+      "identity": "aboudykeddeh276-stack/CASEPATH",
+      "visibility": "public",
+      "default_branch": "main",
+      "url": "https://github.com/aboudykeddeh276-stack/CASEPATH",
+      "readme": {
+        "observed_blob": "b9aff8b3580b6d406472ad33209818a2124fc1b2",
+        "observed_heading": "# CASEPATH — Sovereign Carrier Package",
+        "status": "OBSERVED"
+      },
+      "governance_state": "STATE_EXTERNALLY_UNVALIDATED"
+    },
+    {
+      "repository_id": "1367278323",
+      "identity": "aboudykeddeh276-stack/BRAINK-Sovereign-Virtual-Brain-Console",
+      "visibility": "public",
+      "default_branch": "main",
+      "url": "https://github.com/aboudykeddeh276-stack/BRAINK-Sovereign-Virtual-Brain-Console",
+      "readme": {
+        "observed_blob": "90c80912f28e131bb9430a1a550fc524486380d5",
+        "observed_heading": "<div align=\"center\">",
+        "status": "OBSERVED"
+      },
+      "governance_state": "STATE_EXTERNALLY_UNVALIDATED"
+    },
+    {
+      "repository_id": "1382075771",
+      "identity": "aboudykeddeh276-stack/ServerSpace-By-KeddehSystems",
+      "visibility": "public",
+      "default_branch": "main",
+      "url": "https://github.com/aboudykeddeh276-stack/ServerSpace-By-KeddehSystems",
+      "readme": {
+        "observed_blob": "2ac9ba55265c27e035c00f02e50b76751127525d",
+        "observed_heading": "# K-SYSTEMS: ServerSpace Runtime & Mesh Substrate",
+        "status": "OBSERVED"
+      },
+      "governance_state": "STATE_EXTERNALLY_UNVALIDATED"
+    },
+    {
+      "repository_id": "1402517361",
+      "identity": "aboudykeddeh276-stack/ServerSpace-DNS-Broadcast",
+      "visibility": "public",
+      "default_branch": "master",
+      "url": "https://github.com/aboudykeddeh276-stack/ServerSpace-DNS-Broadcast",
+      "readme": {
+        "observed_blob": "18ad0a45119d375f1baa106463cfd3ab71228fab",
+        "observed_heading": "# K-SYSTEMS: ServerSpace Edge Carrier (DNS Broadcast)",
+        "status": "OBSERVED"
+      },
+      "governance_state": "STATE_EXTERNALLY_UNVALIDATED"
+    },
+    {
+      "repository_id": "1445932345",
+      "identity": "aboudykeddeh276-stack/Braink2.7",
+      "visibility": "public",
+      "default_branch": "main",
+      "url": "https://github.com/aboudykeddeh276-stack/Braink2.7",
+      "readme": {
+        "observed_blob": "2241000802112f1409325030f8b587152b14e459",
+        "observed_heading": "<div align=\"center\">",
+        "status": "OBSERVED"
+      },
+      "governance_state": "STATE_EXTERNALLY_UNVALIDATED"
+    }
+  ]
+}
