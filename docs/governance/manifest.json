@@ -11,7 +11,17 @@
   },
   "ARTIFACT_DOCS_GOVERNANCE_MANIFEST_JSON": {
     "path": "docs/governance/manifest.json",
-    "sha256": "3ee21e3686fd71be659ae43107db4573ada5fa4d019a58adc1eb2ac7aa03ad54",
+    "sha256": "22a8bc7fd562a9ef6dab603ae2e1e82188202d18c67947383d634ac39c54d294",
+    "state": "STATE_MODEL_LOCAL"
+  },
+  "ARTIFACT_DOCS_GOVERNANCE_PUBLIC_REPOSITORY_INDEX_JSON": {
+    "path": "docs/governance/public-repository-index.json",
+    "sha256": "18d666d7ab7dba4a9ac0bd028b6a579458718e8c6c70b3ddc9e738e850381e55",
+    "state": "STATE_MODEL_LOCAL"
+  },
+  "ARTIFACT_DOCS_GOVERNANCE_PUBLIC_REPOSITORY_INDEX_MD": {
+    "path": "docs/governance/public-repository-index.md",
+    "sha256": "250b327fc2abdd420efb358a67413c41b30a73dd92335a3748c274c2135c5c03",
     "state": "STATE_MODEL_LOCAL"
   },
   "ARTIFACT_DOCS_GOVERNANCE_REPOSITORY_GOVERNANCE_STANDARD_MD": {
@@ -31,12 +41,12 @@
   },
   "ARTIFACT_README_MD": {
     "path": "README.md",
-    "sha256": "3430e9f9d25362bb1f1d5d7128eb558fa5796aca1d0fb159704fb987943eef12",
+    "sha256": "5c9dad2413a7370faf90a2c19fe821a840aa95bcfbf8c9d735b44e436a0fa313",
     "state": "STATE_MODEL_LOCAL"
   },
   "ARTIFACT_SCRIPTS_VALIDATE_GOVERNANCE_PY": {
     "path": "scripts/validate-governance.py",
-    "sha256": "f1f88729704d15a97bf231f3031c65a2bf09cd173819c766bac50fe04abbef23",
+    "sha256": "3ac9fa995b8cf418c4e94cdd57323cf1923ffdd55641a8a945c5bd15c499e5a8",
     "state": "STATE_MODEL_LOCAL"
   }
 }
