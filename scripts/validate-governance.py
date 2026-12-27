@@ -29,6 +29,8 @@ REQUIRED_FILES = [
     "docs/governance/agentic-intelligence-cli.md",
     "docs/governance/strict-deep-analysis-comment.md",
     "scripts/validate-governance.py",
+    "docs/governance/public-repository-index.json",
+    "docs/governance/public-repository-index.md",
 ]
 
 MANIFEST_PATH = "docs/governance/manifest.json"
