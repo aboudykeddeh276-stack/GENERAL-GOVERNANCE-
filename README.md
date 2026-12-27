@@ -223,3 +223,7 @@ GENERAL-GOVERNANCE-   (GOVERNANCE_ROOT — source of truth)
 - Runtime lane status: `OPERATIONAL`
 - Registry blocks: `39 / 39 resolved`
 - External repository adoption status: `PENDING_EXTERNAL_REPOSITORY_ADOPTION`
+
+## Public repository navigation
+
+The [public repository identity and navigation index](docs/governance/public-repository-index.md) is a derived, source-referenced inventory. Its [machine-readable snapshot](docs/governance/public-repository-index.json) preserves observed public repository identities and README blob references, without asserting downstream adoption or deployment health.
